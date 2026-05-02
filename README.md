@@ -24,8 +24,8 @@ install.packages("denguedatahub")
 ```
 
 ``` r
-# install.packages("devtools")
-devtools::install_github("thiyangt/denguedatahub")
+# install.packages("pak")
+pak::pak("thiyangt/denguedatahub")
 ```
 
 ## Example
@@ -68,6 +68,16 @@ head(srilanka_weekly_data)
 #> 4  2006    52 12/23/2006 12/29/2006 Kandy          20
 #> 5  2006    52 12/23/2006 12/29/2006 Matale          4
 #> 6  2006    52 12/23/2006 12/29/2006 NuwaraEliya     1
+tail(srilanka_weekly_data)
+#> # A tibble: 6 × 6
+#>    year  week start.date end.date   district    cases
+#>   <dbl> <dbl> <chr>      <chr>      <chr>       <dbl>
+#> 1  2025    52 12/13/2025 12/19/2025 Polonnaruwa    14
+#> 2  2025    52 12/13/2025 12/19/2025 Badulla        25
+#> 3  2025    52 12/13/2025 12/19/2025 Monaragala     24
+#> 4  2025    52 12/13/2025 12/19/2025 Ratnapura      60
+#> 5  2025    52 12/13/2025 12/19/2025 Kegalle        37
+#> 6  2025    52 12/13/2025 12/19/2025 Kalmune         8
 ```
 
 ``` r
@@ -112,7 +122,7 @@ p1 <- ggplot(country_weekly_tsibble, aes(x = yearweek, y = total_cases)) +
 p1
 ```
 
-<img src="man/figures/README-unnamed-chunk-3-1.png" width="100%" />
+<img src="man/figures/README-unnamed-chunk-3-1.png" alt="" width="100%" />
 
 ``` r
 
@@ -150,7 +160,7 @@ ggplot(
   )
 ```
 
-<img src="man/figures/README-unnamed-chunk-4-1.png" width="100%" />
+<img src="man/figures/README-unnamed-chunk-4-1.png" alt="" width="100%" />
 
 ``` r
 
@@ -189,7 +199,7 @@ ggplot(
   )
 ```
 
-<img src="man/figures/README-unnamed-chunk-4-2.png" width="100%" />
+<img src="man/figures/README-unnamed-chunk-4-2.png" alt="" width="100%" />
 
 ## World
 
